@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<AnchorPane xmlns="http://javafx.com/javafx"
+            xmlns:fx="http://javafx.com/fxml"
+            fx:controller="co.edu.uniquindio.poo.veterinariajavafx.viewcontroller.MascotaViewController"
+            prefWidth="650" prefHeight="450">
+
+    <VBox alignment="TOP_CENTER" spacing="12" prefWidth="600" prefHeight="400" style="-fx-padding:20;">
+        <Label text="CRUD Mascotas" style="-fx-font-size: 20; -fx-font-weight: bold;"/>
+
+        <HBox spacing="10">
+            <TextField fx:id="txtId" promptText="ID" prefWidth="80"/>
+            <TextField fx:id="txtNombre" promptText="Nombre" prefWidth="120"/>
+            <TextField fx:id="txtRaza" promptText="Raza" prefWidth="120"/>
+            <TextField fx:id="txtEdad" promptText="Edad" prefWidth="80"/>
+            <ComboBox fx:id="comboTipo" promptText="Tipo" prefWidth="100"/>
+        </HBox>
+
+        <HBox spacing="15" alignment="CENTER">
+            <Button text="Agregar" onAction="#agregarMascota" style="-fx-background-color:#4CAF50; -fx-text-fill:white;"/>
+            <Button text="Actualizar" onAction="#actualizarMascota" style="-fx-background-color:#2196F3; -fx-text-fill:white;"/>
+            <Button text="Eliminar" onAction="#eliminarMascota" style="-fx-background-color:#f44336; -fx-text-fill:white;"/>
+        </HBox>
+
+        <TableView fx:id="tablaMascotas" prefHeight="280" prefWidth="600">
+            <columns>
+                <TableColumn text="ID" prefWidth="100"/>
+                <TableColumn text="Nombre" prefWidth="150"/>
+                <TableColumn text="Especie" prefWidth="100"/>
+                <TableColumn text="Raza" prefWidth="120"/>
+                <TableColumn text="Edad" prefWidth="80"/>
+            </columns>
+        </TableView>
+    </VBox>
+</AnchorPane>
