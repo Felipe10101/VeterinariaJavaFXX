@@ -2,7 +2,7 @@ package co.edu.uniquindio.poo.veterinariajavafx.model;
 
 import java.util.LinkedList;
 
-public class Propietario {
+public class Propietario implements IObligacion{
     private String nombre;
     private String telefono;
     private String direccion;
